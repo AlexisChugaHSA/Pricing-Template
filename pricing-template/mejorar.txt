@@ -1,0 +1,42 @@
+1. Warning: React does not recognize the `cclassName` prop on a DOM element. XXXXXX
+2. Error al cargar las empresas, se excede el tiempo XXX
+3. Error al cargar datos filtrados, se excede el tiempo XXXXX
+4. Lista desplegable a lado de buscar no funciona XXXXX
+5. Que función hace el botón electrodomésticos XXXX
+6. En los mejores precios no cargan bien los logos de la GanGa y Computron XXX
+8.El buscador no encuentra los productos incluso buscando dentro de la categoria XXXX
+
+Crecos
+Marcimex
+Almacenes Japón
+Orve Hogar
+La Ganga
+Computron
+Novicompu
+Point
+Super Paco
+
+
+
+## Arreglar cargar mas que aparece a la derecha XXXXXX
+## Eliminar productos nulos "--" y carcateristicas con "NO"XXXXX
+### Poner un antiscraping- Antibots
+### Google Analitycs, Console, hotjar
+### Atar filtros a cualquier filtro previo XXXXXX
+### Para el Random, escoger los articulos que:
+	- Esté en al menos 2 empresas
+	- y que sea el mas barato 
+	- uno por categoria (aleatorio)
+	- Caracteristicas aleatorias
+--- Obtener correos 
+
+### Poner candado o bloquear la tendencia y el modelo, quitar la ruta del api, no accesible,
+## cambiar modelo a modelo homologado, cuando despliegue  hacer boton para que envíe a la https://hsa.company/analitica-y-comportamiento-de-mercado/
+### boton analizar inhabilitado pero si hace clic le mande a la ruta
+### Hacer cuenta cursor 
+### Login
+### Poner con candado los filtros
+### Crear un GitHub con el Proyecto
+### guardar Logs
+
+** Publicar -- Buscar cresa -- reemplazar --sobreescribir q si

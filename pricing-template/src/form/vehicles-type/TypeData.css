@@ -1,0 +1,106 @@
+.category-carousel {
+  position: relative;
+  padding: 20px 0;
+}
+
+.scroll-container {
+  white-space: nowrap;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.category-item {
+  position: relative;
+  min-width: 150px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  overflow: hidden;
+  border-radius: 12px; /* Bordes redondeados más suaves */
+  border: 2px solid #e0e0e0; /* Borde sutil */
+  background: #fff; /* Fondo blanco para un aspecto limpio */
+}
+
+.category-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada al hacer hover */
+  border-color: #007bff; /* Cambia el color del borde al hacer hover */
+}
+
+.category-item img {
+  max-height: 80px;
+  object-fit: contain;
+  transition: transform 0.3s ease-in-out;
+}
+
+.category-item:hover img {
+  transform: scale(1.1);
+}
+
+.type-lable {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.total-item {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: #ff6f61;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Sombra suave para el contador */
+}
+.scroll-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1;
+  border-radius: 50%; /* Botones redondeados */
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Suaviza el cambio de color y la transformación */
+}
+
+.scroll-button.left {
+  left: -20px;
+}
+
+.scroll-button.right {
+  right: -20px;
+}
+
+.scroll-button:hover {
+  background-color: rgba(18, 85, 231, 0.7);
+  transform: translateY(-50%) scale(1.1); /* Mantén la flecha centrada verticalmente mientras escalas */
+}
+
+.category-carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.scroll-button:hover {
+  background-color: rgba(18, 85, 231, 0.7);
+}
+  
+
+.scroll-button:active {
+  transform: scale(1.1);
+}
+
+

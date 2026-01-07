@@ -1,0 +1,119 @@
+.listing-sidebar {
+    background-color: #f9f9f9;
+   
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+
+  .filters-container {
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .filters-header {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: #007bff;
+    color: white;
+    
+    border-radius: 8px;
+    animation: slide-down 0.5s ease-in-out;
+  }
+  
+  @keyframes slide-down {
+    0% {
+      transform: translateY(-20px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+  .list-group-item {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .list-group-item:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .selected-filters {
+    margin-top: 20px;
+  }
+
+  .widget-banner{
+    padding-bottom: 50px;
+  }
+
+  .selected-filter-item {
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    animation: fade-in 0.5s ease;
+  }
+  
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }a
+    100% {
+      opacity: 1;
+    }
+  }
+  
+  .remove-filter-btn {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  .remove-filter-btn:hover {
+    color: #ff0000;
+  }
+  
+
+  .filter-search-input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 80%;
+  }
+  
+  .filter-search-clear {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: #337ab7;
+  }
+  
+  .filter-clear {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: #337ab7;
+    margin-top: 10px;
+  }
+  
+  .filter-search-clear i, .filter-clear i {
+    font-size: 16px;
+    margin-right: 0px;
+    padding: 5px;
+  }
